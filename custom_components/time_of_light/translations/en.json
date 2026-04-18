@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Time of Light",
+        "description": "ON by time sensor. OFF by time sensor.",
+        "data": {
+          "enabled": "Enabled",
+          "on_enabled": "ON: block enabled",
+          "on_time_sensor": "ON: time sensor",
+          "on_action": "ON: action",
+          "on_targets": "ON: targets",
+          "on_offset_min": "ON: offset (min)",
+          "off_enabled": "OFF: block enabled",
+          "off_time_sensor": "OFF: time sensor",
+          "off_action": "OFF: action",
+          "off_targets": "OFF: targets",
+          "off_offset_min": "OFF: offset (min)",
+          "manual_reconcile_enabled": "Manual state control",
+          "verify_max_retries": "Verification retries",
+          "verify_retry_delay_seconds": "Delay between verification retries (sec)",
+          "past_due_catch_up_minutes": "Catch-up window for missed event (min)"
+        }
+      }
+    },
+    "error": {
+      "need_on_sensor": "Select ON time sensor.",
+      "need_on_targets": "Select ON targets.",
+      "need_off_sensor": "Select OFF time sensor.",
+      "need_off_targets": "Select OFF targets.",
+      "internal_error": "Internal error. Check logs."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "description": "Edit options. Events: Developer Tools → Events → time_of_light_event.",
+        "data": {
+          "enabled": "Enabled",
+          "on_enabled": "ON: block enabled",
+          "on_time_sensor": "ON: time sensor",
+          "on_action": "ON: action",
+          "on_targets": "ON: targets",
+          "on_offset_min": "ON: offset (min)",
+          "off_enabled": "OFF: block enabled",
+          "off_time_sensor": "OFF: time sensor",
+          "off_action": "OFF: action",
+          "off_targets": "OFF: targets",
+          "off_offset_min": "OFF: offset (min)",
+          "reset_options": "Reset options",
+          "manual_reconcile_enabled": "Manual state control",
+          "verify_max_retries": "Verification retries",
+          "verify_retry_delay_seconds": "Delay between verification retries (sec)",
+          "past_due_catch_up_minutes": "Catch-up window for missed event (min)"
+        }
+      }
+    }
+  }
+}

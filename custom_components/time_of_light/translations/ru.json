@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Время света",
+        "description": "ВКЛ по сенсору времени. ВЫКЛ по сенсору времени.",
+        "data": {
+          "enabled": "Включено",
+          "on_enabled": "ВКЛ: блок включен",
+          "on_time_sensor": "ВКЛ: сенсор времени",
+          "on_action": "ВКЛ: действие",
+          "on_targets": "ВКЛ: устройства",
+          "on_offset_min": "ВКЛ: сдвиг (мин) — минус раньше, плюс задержка",
+          "off_enabled": "ВЫКЛ: блок включен",
+          "off_time_sensor": "ВЫКЛ: сенсор времени",
+          "off_action": "ВЫКЛ: действие",
+          "off_targets": "ВЫКЛ: устройства",
+          "off_offset_min": "ВЫКЛ: сдвиг (мин) — минус раньше, плюс задержка",
+          "manual_reconcile_enabled": "Контроль ручного переключения",
+          "verify_max_retries": "Повторные попытки проверки",
+          "verify_retry_delay_seconds": "Задержка между проверками (сек)",
+          "past_due_catch_up_minutes": "Окно догонки пропущенного события (мин)"
+        }
+      }
+    },
+    "error": {
+      "need_on_sensor": "Выберите сенсор времени для ВКЛ.",
+      "need_on_targets": "Выберите устройства для ВКЛ.",
+      "need_off_sensor": "Выберите сенсор времени для ВЫКЛ.",
+      "need_off_targets": "Выберите устройства для ВЫКЛ.",
+      "internal_error": "Внутренняя ошибка. Смотрите логи."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Настройки",
+        "description": "Изменение параметров. События: Developer Tools → Events → time_of_light_event.",
+        "data": {
+          "enabled": "Включено",
+          "on_enabled": "ВКЛ: блок включен",
+          "on_time_sensor": "ВКЛ: сенсор времени",
+          "on_action": "ВКЛ: действие",
+          "on_targets": "ВКЛ: устройства",
+          "on_offset_min": "ВКЛ: сдвиг (мин)",
+          "off_enabled": "ВЫКЛ: блок включен",
+          "off_time_sensor": "ВЫКЛ: сенсор времени",
+          "off_action": "ВЫКЛ: действие",
+          "off_targets": "ВЫКЛ: устройства",
+          "off_offset_min": "ВЫКЛ: сдвиг (мин)",
+          "reset_options": "Сбросить настройки записи",
+          "manual_reconcile_enabled": "Контроль ручного переключения",
+          "verify_max_retries": "Повторные попытки проверки",
+          "verify_retry_delay_seconds": "Задержка между проверками (сек)",
+          "past_due_catch_up_minutes": "Окно догонки пропущенного события (мин)"
+        }
+      }
+    }
+  }
+}

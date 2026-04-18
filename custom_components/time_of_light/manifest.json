@@ -1,0 +1,14 @@
+{
+  "domain": "time_of_light",
+  "name": "Время света",
+  "version": "0.4.2",
+  "documentation": "https://github.com/bezuglyy/time_of_light",
+  "issue_tracker": "https://github.com/bezuglyy/time_of_light/issues",
+  "config_flow": true,
+  "requirements": [],
+  "codeowners": [
+    "@bezuglyy"
+  ],
+  "iot_class": "local_push",
+  "integration_type": "device"
+}

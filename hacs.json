@@ -2,6 +2,5 @@
   "name": "Время света",
   "content_in_root": false,
   "render_readme": true,
-  "homeassistant": "2025.1.0",
-  "filename": "custom_components/time_of_light/manifest.json"
+  "homeassistant": "2025.1.0"
 }

@@ -1,48 +1,31 @@
 # Время света
 
-![Время света](brand/logo.png)
+Кастомная интеграция для [Home Assistant](https://www.home-assistant.io) · версия **0.4.2**.
 
-**Время света** — кастомная интеграция Home Assistant для управления устройствами по времени из двух `timestamp`-сенсоров:
-- время включения;
-- время выключения.
+![icon](custom_components/time_of_light/brand/icon.png)
+
+| | |
+|---|---|
+| Домен | `time_of_light` |
+| Версия | 0.4.2 |
+| Тип | custom integration |
+
+## Описание
+
+Управление устройствами по времени с использованием датчиков времени.
 
 ## Возможности
-- настройка через UI
-- отдельные блоки ВКЛ и ВЫКЛ
-- действия `turn_on`, `turn_off`, `toggle`
-- выбор нескольких устройств
-- сдвиг времени в минутах
-- догонка пропущенных событий
-- диагностические сенсоры
-- встроенные иконка и логотип
 
-## Установка через HACS
-1. Открой **HACS** → **⋮** → **Custom repositories**
-2. Добавь репозиторий: `https://github.com/bezuglyy/time_of_light`
-3. Выбери категорию **Integration**
-4. Установи **Время света**
-5. Перезапусти Home Assistant
+- Сенсоры и мониторинг состояния
 
-## Что есть в архиве
-- `custom_components/time_of_light/`
-- `brand/icon.png`
-- `brand/logo.png`
-- `custom_components/time_of_light/icon.png`
-- `custom_components/time_of_light/logo.png`
-- `README.md`
-- `CHANGELOG.md`
-- `hacs.json`
-- `info.md`
-- `LICENSE`
-- `install.sh`
+## Установка
 
-## Что улучшено
-- встроены новые `icon.png` и `logo.png`
-- русское название интеграции
-- дополнены переводы и описания
-- обновлён `manifest.json`
-- добавлен `integration_type`
-- улучшена совместимость через `entry.runtime_data`
+1. Скопируйте папку `custom_components/{domain}/` в каталог `custom_components/` конфигурации Home Assistant.
+2. Перезапустите Home Assistant.
+3. Настройки → Устройства и службы → Добавить интеграцию → **{mname}**.
+
+> Установка через HACS: добавьте репозиторий `https://github.com/bezuglyy/{repo}` как Custom repository (категория Integration).
 
 ## Лицензия
+
 MIT
